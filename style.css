@@ -1,0 +1,37 @@
+header{
+    width: 1350px;
+height: 156px;
+border-width: 1px;
+angle: 0 deg;
+opacity: 1;
+
+}
+.header__img{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 400px;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+.logo>button{
+    width: 219px;
+height: 63px;
+border: 5px solid orangered;
+color: orangered;
+top: 48px;
+left: 1007px;
+border-width: 3px;
+angle: 0 deg;
+opacity: 1;
+border-radius: 20px;
+
+}
+.img__write{
+    display: flex;
+    gap: 10px;
+}
